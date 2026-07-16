@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salesforce_Product_Area__c</fullName>
+    <label>Salesforce Product Area</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Forecasting &amp; Replenishment</fullName>
+                <default>false</default>
+                <label>Forecasting &amp; Replenishment</label>
+            </value>
+            <value>
+                <fullName>Promotions</fullName>
+                <default>false</default>
+                <label>Promotions</label>
+            </value>
+            <value>
+                <fullName>Space &amp; Assortment</fullName>
+                <default>false</default>
+                <label>Space &amp; Assortment</label>
+            </value>
+            <value>
+                <fullName>Workforce</fullName>
+                <default>false</default>
+                <label>Workforce</label>
+            </value>
+            <value>
+                <fullName>CPG</fullName>
+                <default>false</default>
+                <label>CPG</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>
